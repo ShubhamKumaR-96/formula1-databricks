@@ -1,0 +1,17 @@
+# Databricks
+.databricks/
+.databricks-connect/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Data (raw, not committed)
+*.csv
+!data/dataset_links.txt

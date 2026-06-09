@@ -1,0 +1,4 @@
+# Databricks runtime includes these by default
+# No additional libraries needed for this project
+# pyspark>=3.4.0
+# delta-spark>=2.4.0

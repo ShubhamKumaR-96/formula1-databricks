@@ -1,0 +1,13 @@
+Formula 1 Dataset Sources
+==========================
+
+1. Kaggle (recommended - CSV format, ready to upload)
+   https://www.kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2024
+
+2. Ergast API (source data)
+   http://ergast.com/mrd/
+
+3. Official F1 Data
+   https://www.formula1.com/en/results.html
+
+Download CSV from Kaggle, then upload to Databricks FileStore.
